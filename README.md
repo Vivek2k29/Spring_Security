@@ -68,61 +68,12 @@ src/main/java
 
 ---
 
-## API Endpoints
-
-### Register User
-
-POST /auth/register
-
-Request Body:
-
-{
-"name": "John Doe",
-"email": "[john@example.com](mailto:john@example.com)",
-"password": "password123"
-}
-
-### Login User
-
-POST /auth/login
-
-Request Body:
-
-{
-"email": "[john@example.com](mailto:john@example.com)",
-"password": "password123"
-}
-
-Response:
-
-{
-"accessToken": "jwt_token"
-}
-
----
-
 ## Security Features
 
 * Passwords are stored in encrypted format using BCryptPasswordEncoder.
 * JWT tokens are generated after successful authentication.
 * Unauthorized requests are blocked by Spring Security.
 * Stateless authentication mechanism.
-
----
-
-## Database Configuration
-
-Create a MySQL database:
-
-CREATE DATABASE authdb;
-
-Configure application.properties:
-
-spring.datasource.url=jdbc:mysql://localhost:3306/authdb
-spring.datasource.username=root
-spring.datasource.password=your_password
-
-spring.jpa.hibernate.ddl-auto=update
 
 ---
 
